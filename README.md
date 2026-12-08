@@ -1,4 +1,6 @@
-# Tugnerix - FVWM Retro Desktop 🖥️
+![Tugnerix_Logo](doc/Tugnerix_Logo_128.png)
+
+# Tugnerix - FVWM Retro Desktop
 
 Tugnerix ist eine Fvwm3 Konfiguration um ein einfaches und übersichtliches Benutzererlebnis zu realisieren. Es ist ein reiner 2D Desktop (keine Compositing Elemente wie Schatten usw) und soll auf älteren Computern und in Virtuellen Maschinen flüssig laufen. Das Aussehen orientiert sich an älteren Betriebsystemen.
 
@@ -78,9 +80,9 @@ Zum Beispiel können nicht alle Icon Sets per git heruntergeladen werden, sonder
 
 Führe folgende Shell-Skripte im Unterordner der genutzten Distribution aus. Danach ist der X-Server bereit.
 
-(Script `inst_010_sudo.sh`: dient nur als Anleitung für die bereits ausgeführten Schritte.)
-Script `inst_020_shell.sh`: installiert wenige Shell Programme.
-Script `inst_030_X.sh`: installiert X Server, FVWM, PCmanFM und weitere notwendige Pakete für eine minimale X Umgebung.  
+* (Script `inst_010_sudo.sh`: dient nur als Anleitung für die bereits ausgeführten Schritte.)
+* Script `inst_020_shell.sh`: installiert wenige Shell Programme.
+* Script `inst_030_X.sh`: installiert X Server, FVWM, PCmanFM und weitere notwendige Pakete für eine minimale X Umgebung.  
 
 ⚠️ **Achtung!** lightdm wird nicht automatisch mit installiert sondern muss per Hand installiert werden.
 
@@ -89,13 +91,13 @@ Script `inst_030_X.sh`: installiert X Server, FVWM, PCmanFM und weitere notwendi
 ⚠️ **Achtung!** Die `.fvwm` Konfiguration muss per Hand installiert werden bevor das Script `inst_031_X_config.sh` ausgeführt wird.
 Es gibt 3 Möglichkeiten:
 
-a) Erzeugen Sie einen symbolischen Link `.fvwm->~/.tugnerix/tugnerix/.fvwm` im Homeverzeichnis.
+* a) Erzeugen Sie einen symbolischen Link `.fvwm->~/.tugnerix/tugnerix/.fvwm` im Homeverzeichnis.
    ```bash
    cd ~/
    ln -s .tugnerix/tugnerix/.fvwm
    ```
-b) Kopieren Sie den `.fvwm` Ordner im Repository Verzeichnis ins Homeverzeichnis.
-c) Checken sie nur den `.fvwm` Ordner auch im Homeverzeichnis aus.
+* b) Kopieren Sie den `.fvwm` Ordner im Repository Verzeichnis ins Homeverzeichnis.
+* c) Checken sie nur den `.fvwm` Ordner auch im Homeverzeichnis aus.
 
 6. **X Konfiguration installieren:**
 
@@ -103,7 +105,7 @@ Script `inst_031_X_config.sh`: Installiert die notwendigen Konfigurationen wie `
 
 7. **X Server starten:**
 
-Entweder mit `startx` oder lightdm (ausloggen und erneut einloggen).
+Entweder mit `startx` oder lightdm (Neustart).
 
 8. **Internet Programme wie Firefox usw installieren:**
 
