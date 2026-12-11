@@ -32,6 +32,18 @@ Der Benutzer muss sich nicht aus unzähligen Fensterdekorationen, Hintergründen
 | **Nextstep** | Legendäre Optik des NeXTSTEP-Betriebssystems | GNUstep Icons |
 | **Windows NT** | Optik angelehnt an Windows NT | Chicago95 Icons |
 
+
+## Screenshots
+
+### Default
+<p align="center">
+  <img src="doc/screenshots/Default-Bildschirmfoto.png" alt="Default" width="800">
+</p>
+
+<p align="center">
+  👉 <a href="doc/SCREENSHOTS.md"><b>Weiteren Screenshots ansehen</b></a>
+</p>
+
 ---
 
 ## 📦 Installation
