@@ -15,6 +15,7 @@ sudo apt install \
      conky-std \
      stalonetray \
      volumeicon-alsa \
+     pasystray \
      alsa-utils \
      pipewire-audio \
      network-manager \
